@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Purple 💜</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(to bottom right, #4b0082, #8a2be2);
+      font-family: 'Georgia', serif;
+      color: #fff;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+    .card {
+      background-color: rgba(255, 255, 255, 0.1);
+      border: 2px solid #d8b9ff;
+      border-radius: 20px;
+      padding: 30px 40px;
+      width: 520px;
+      text-align: center;
+      box-shadow: 0 8px 16px rgba(0,0,0,0.4);
+      line-height: 1.6;
+      white-space: pre-line;
+      position: relative;
+    }
+    h1 {
+      font-size: 30px;
+      color: #e6ccff;
+      margin-bottom: 15px;
+    }
+    p {
+      font-size: 18px;
+      margin: 0;
+    }
+    .highlight {
+      color: #ffd1ff;
+      font-style: italic;
+      font-weight: 600;
+    }
+    .button {
+      margin-top: 25px;
+      padding: 12px 28px;
+      background-color: #d8b9ff;
+      color: #4b0082;
+      border: none;
+      border-radius: 12px;
+      cursor: pointer;
+      font-weight: bold;
+      font-size: 16px;
+      transition: background-color 0.3s ease;
+    }
+    .button:hover {
+      background-color: #c89df0;
+    }
+    #secretMessage {
+      margin-top: 20px;
+      font-size: 16px;
+      color: #ffe6ff;
+      display: none;
+      font-style: italic;
+      border-top: 1px solid #d8b9ff;
+      padding-top: 15px;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Purple</h1>
+    <p>
+I’ve heard your voice —<br />
+how it softly says, <span class="highlight">“Hey Mama,”</span><br />
+and it feels like home.<br /><br />
+
+Missing your contagious laughter that erupts while you scroll on facebook,<br />
+somehow making me forget how we are miles apart.<br />
+Your voice lives rent free in my head Mon amour,<br />
+My sweet gangster lol.<br /><br />
+
+You say, <em>"I hate you,"</em><br />
+and I smile,<br />
+because I could never.<br /><br />
+
+Every almost,<br />
+every maybe,<br />
+pulls me closer<br />
+to becoming the version of me<br />
+that won’t disappear this time.<br /><br />
+
+You are mine,<br />
+and oh how i just want you to actually kidnap me lol<br />
+and maybe let you bite me <br/>
+to chase sunsets everywhere,<br />
+laughing away our pains and old shadows.<br /><br />
+
+Forever yours,<br />
+<span class="highlight">Your Sunwie.</span>
+    </p>
+    <button class="button" onclick="showSecret()">For You 💜</button>
+    <div id="secretMessage">
+      <p>Even in silence, I carry you in my heart...always.</p>
+    </div>
+  </div>
+
+  <script>
+    function showSecret() {
+      const secret = document.getElementById('secretMessage');
+      if (secret.style.display === 'none' || secret.style.display === '') {
+        secret.style.display = 'block';
+      } else {
+        secret.style.display = 'none';
+      }
+    }
+  </script>
+</body>
+</html>
